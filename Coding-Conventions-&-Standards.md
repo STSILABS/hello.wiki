@@ -1,5 +1,8 @@
 ## Angular Conventions
 * Organize files under app/assets/javascripts
-* app.js contains the app configuration, routes, etc.
-* Controllers, Directives, Templates, Services, etc. are all in the corresponding subfolders, and in separate files (e.g. one file per controller)
+  * `app.js` contains the app configuration, routes, etc.
+  * `application.js` is used by Rails to specify which JavaScript files are bundled together
+  * `utilities.js` contains useful global functions from Ben Morris
+* Directives go into the `directives` folder
+* Controllers, Templates and Services get grouped together under functional areas. See [this link](http://cliffmeyers.com/blog/2013/4/21/code-organization-angularjs-javascript) for details
 
